@@ -15,7 +15,10 @@
 * **Speed** - **UNIVAC I** was markedly slower than modern computers, likely by millions of times in processing speed, highlighting the vast technological advancements in computational capabilities over time.
 * **Performance** - **UNIVAC I** exhibited superior performance to **ENIAC**, operating at higher speeds and with enhanced computational capabilities.
 * **UNIVAC I** aimed to replace the older punched-card accounting machines in commercial data processing.
-
+* It used an operator keyboard and console typewriter for simple, or limited, input and magnetic tape for all other input and output.
+* **Operator Keyboard and Console Typewriter** -Used for simple or limited data entry tasks, operators could input commands or data directly.
+* **Magnetic Tape** - This medium was employed for extensive input and output needs.
+* **Printed Output on Tape and Tape Printer** - Translated recorded data into printed copies for easy reading and interpretation by users.
 
 
 
