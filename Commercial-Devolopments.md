@@ -12,6 +12,8 @@
 * **UNIVAC I** is the rectangular cabinet-like structure,approximately 14.5 feet long, 7.5 feet wide, and 9 feet hight.
 * It used fewer vacuum tubes compared to **ENIAC**. The **UNIVAC I** used approximately **5,000** vacuum tubes.
 * **size** - **UNIVAC I** was significantly smaller than **ENIAC** but still larger than modern computers, occupying a substantial amount of space within a room.
+* **Speed** - **UNIVAC I** was markedly slower than modern computers, likely by millions of times in processing speed, highlighting the vast technological advancements in computational capabilities over time.
+
 
 
 
