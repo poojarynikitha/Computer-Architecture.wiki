@@ -9,6 +9,7 @@
 * **Remington Rand** played a pivotal role in the history and commercialization of the **Universal Automatic Computer (UNIVAC)** .
 * One of the special features of **UNIVAC** was its early adoption of a **stored-program architecture** . 
 * **stored-program architecture** - **UNIVAC's** adoption of the stored-program concept enabled it to store instructions and data in memory, streamlining operations and enhancing its computational efficiency.
+* **UNIVAC I** is the rectangular cabinet-like structure,approximately 14.5 feet long, 7.5 feet wide, and 9 feet high.
 
 
 
