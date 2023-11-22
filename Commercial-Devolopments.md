@@ -13,6 +13,12 @@
 * It used fewer vacuum tubes compared to **ENIAC**. The **UNIVAC I** used approximately **5,000** vacuum tubes.
 * **size** - **UNIVAC I** was significantly smaller than **ENIAC** but still larger than modern computers, occupying a substantial amount of space within a room.
 * **Speed** - **UNIVAC I** was markedly slower than modern computers, likely by millions of times in processing speed, highlighting the vast technological advancements in computational capabilities over time.
+* **Performance** - **UNIVAC I** exhibited superior performance to **ENIAC**, operating at higher speeds and with enhanced computational capabilities.
+
+
+
+
+
 
 
 
