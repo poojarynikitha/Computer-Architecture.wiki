@@ -7,3 +7,4 @@
 
 * The invention and development of the **Universal Automatic Computer (UNIVAC)** were spearheaded by **J. Presper Eckert** and **John Mauchly** .
 * **Remington Rand** played a pivotal role in the history and commercialization of the **Universal Automatic Computer (UNIVAC)** .
+* One of the special features of **UNIVAC** was its early adoption of a **stored-program architecture** . 
