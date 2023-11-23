@@ -47,7 +47,7 @@
 4|IBM Model 75|5.1 MHz|256 KB–1 MB|$1,900,000|
 
 
-
+* **Disadvantage** IBM's size sometimes leads to slow decision-making, it faces stiff competition, and its high-end solutions can be costly for smaller businesses.
 
 
 
