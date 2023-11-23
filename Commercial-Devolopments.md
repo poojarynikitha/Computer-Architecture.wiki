@@ -32,7 +32,7 @@
 * **Transition from Vacuum Tubes to Transistors** - The **System/360** series switched from using vacuum tubes to **IBM's Solid Logic Technology (SLT)**, which used transistors and made computers more powerful, smaller, and more reliable due to the transistors' efficiency compared to vacuum tubes.
 * **Solid Logic Technology (SLT)**
 
-<p align="center"> <img src= "https://github.com/poojarynikitha/Computer-Architecture/assets/126642704/9c5d605e-68ab-4dbb-a016-5ab3c2d3db23)" width="50%" height="50%">
+<p align="center"> <img src= "https://github.com/poojarynikitha/Computer-Architecture/assets/126642704/9c5d605e-68ab-4dbb-a016-5ab3c2d3db23)" width="30%" height="30%">
 
 
 
