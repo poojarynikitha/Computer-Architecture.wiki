@@ -38,7 +38,10 @@
 * **IBM System/360 computers**:models **40, 50, 65**, and **75** were all introduced in **1964**.
 <p align="center"> <img src= "https://github.com/poojarynikitha/Computer-Architecture/assets/126642704/ac8a48d2-e918-40bb-a9cc-3108c68829c1)" width="40%" height="40%">
 * 
-
+ 
+|**Sr.No**|**Clock Rate**| **Range of Memory Sizes**| **Approximate Price**|
+|:--------|:-----------------------------------------------|:----------------------|:----------------------|
+1|IBM Model 40|1.6 MHz|32 KB–256 KB|$225,000|
 
 
 
