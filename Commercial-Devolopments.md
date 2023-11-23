@@ -22,6 +22,13 @@
 * **UNIVAC** faced challenges with its large size, limited processing speed, frequent maintenance needs due to vacuum tube fragility, constrained memory, and complex, low-level programming demands compared to contemporary computers.
 
 ## IBM
+* In the **1950s** and early **1960s**, systems like the **IBM 705** and **IBM 1401**, while less powerful, acted as central data hubs in businesses, laying the groundwork for modern mainframes.
+
+
+
+
+
+
 
 
 
