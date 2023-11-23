@@ -19,6 +19,13 @@
 * **Operator Keyboard and Console Typewriter** -Used for simple or limited data entry tasks, operators could input commands or data directly.
 * **Magnetic Tape** - This medium was employed for extensive input and output needs.
 * **Printed Output on Tape and Tape Printer** - Translated recorded data into printed copies for easy reading and interpretation by users.
+* **UNIVAC** faced challenges with its large size, limited processing speed, frequent maintenance needs due to vacuum tube fragility, constrained memory, and complex, low-level programming demands compared to contemporary computers.
+
+
+
+
+
+
 
 
 
