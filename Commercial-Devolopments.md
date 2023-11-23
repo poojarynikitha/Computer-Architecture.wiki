@@ -21,6 +21,8 @@
 * **Printed Output on Tape and Tape Printer** - Translated recorded data into printed copies for easy reading and interpretation by users.
 * **UNIVAC** faced challenges with its large size, limited processing speed, frequent maintenance needs due to vacuum tube fragility, constrained memory, and complex, low-level programming demands compared to contemporary computers.
 
+## IBM
+
 
 
 
