@@ -25,7 +25,10 @@
 * In the **1950s** and early **1960s**, systems like the **IBM 705** and **IBM 1401**, while less powerful, acted as central data hubs in businesses, laying the groundwork for modern mainframes.
 * The **IBM System/360 (S/360)**, introduced by **IBM** on **April 7**, **1964**, encompassed a series of **mainframe computers** delivered from **1965** to **1978**.
 * **Mainframe computers**, also known as "**big iron**," are used by big companies for important tasks like handling large amounts of data and processing essential transactions.
-
+* The **System/360** was the first computer family designed to handle both business and scientific tasks of all sizes.
+* **Size** - The **System/360** represented a range of sizes, from smaller models like the Model 30 with memory starting from 8 KB to larger models capable of up to 8 MB of main memory.
+* **Performance** - The performance of the **System/360** models varied widely. 
+* The slowest **Model 30** could handle up to **34,500** instructions per second, while the high-performance **Model 91** introduced in **1967** could execute a remarkable **16.6 million** instructions per second.
 
 
 
