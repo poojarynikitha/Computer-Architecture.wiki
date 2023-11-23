@@ -30,7 +30,7 @@
 * **Performance** - The performance of the **System/360** models varied widely. 
 * The slowest **Model 30** could handle up to **34,500** instructions per second, while the high-performance **Model 91** introduced in **1967** could execute a remarkable **16.6 million** instructions per second.
 * **Transition from Vacuum Tubes to Transistors** - The **System/360** series switched from using vacuum tubes to **IBM's Solid Logic Technology (SLT)**, which used transistors and made computers more powerful, smaller, and more reliable due to the transistors' efficiency compared to vacuum tubes.
-* **Solid Logic Technology (SLT)**
+* **Solid Logic Technology (SLT)** - It was a way of building computer components using tiny electronic parts called transistors, helping make computers smaller, faster, and more reliable compared to older methods using larger, less efficient parts like vacuum tubes
 
 <p align="center"> <img src= "https://github.com/poojarynikitha/Computer-Architecture/assets/126642704/9c5d605e-68ab-4dbb-a016-5ab3c2d3db23)" width="30%" height="30%">
 
