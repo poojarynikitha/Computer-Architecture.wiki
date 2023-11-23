@@ -35,6 +35,10 @@
 * **Solid Logic Technology cards**
 <p align="center"> <img src= "https://github.com/poojarynikitha/Computer-Architecture/assets/126642704/9c5d605e-68ab-4dbb-a016-5ab3c2d3db23)" width="30%" height="30%">
 
+* **IBM System/360 computers**:models **40, 50, 65**, and **75** were all introduced in **1964**.
+<p align="center"> <img src= "https://github.com/poojarynikitha/Computer-Architecture/assets/126642704/ac8a48d2-e918-40bb-a9cc-3108c68829c1)" width="30%" height="30%">
+
+
 
 
 
